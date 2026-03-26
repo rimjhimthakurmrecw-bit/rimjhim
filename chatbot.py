@@ -4,7 +4,7 @@ import os
 
 st.title("CHATBOT")
 
-API_KEY = os.gentev("OPENROUITER_API_KEY")
+API_KEY = os.getenv("OPENROUITER_API_KEY")
 
 if "chat" not in st.session_state:
     st.session_state.chat = []
